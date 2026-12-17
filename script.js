@@ -1,5 +1,5 @@
 // Número de WhatsApp da Estética Automotiva (55 + DDD + Número)
-const WHATSAPP_ESTETICA = "5547999999999";
+const WHATSAPP_ESTETICA = "5547996505230";
 
 let porteAtual = "hatch";
 let porteLabelAtual = "Hatch / Compacto";
