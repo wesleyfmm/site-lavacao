@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apex Detailing | Estética Automotiva & Lavagem Técnica</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Cabeçalho -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">APEX <span>DETAILING</span></a>
+      <nav>
+        <a href="#pacotes">Pacotes & Valores</a>
+        <a href="#diferenciais">Por que nós</a>
+        <a href="#localizacao">Localização</a>
+      </nav>
+      <button class="btn-primary btn-small btn-wpp-geral">Orçamento Rápido</button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <span class="badge">PROTEÇÃO • BRILHO • DETALHAMENTO</span>
+      <h1>SEU CARRO COM ASPECTO DE ZERO KM TODOS OS DIAS</h1>
+      <p>Lavagem técnica, higienização interna profunda, polimento e vitrificação com produtos de alta performance.</p>
+      <div class="hero-buttons">
+        <a href="#pacotes" class="btn-primary">Ver Pacotes e Preços</a>
+        <button class="btn-secondary btn-wpp-geral">Agendar no WhatsApp</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tabela de Pacotes com Seletor de Veículo -->
+  <section id="pacotes" class="services section">
+    <div class="container">
+      <div class="section-header">
+        <h2>PACOTES E VALORES</h2>
+        <p>Selecione o porte do seu veículo para ver os valores atualizados</p>
+
+        <!-- Seletor de Porte do Veículo -->
+        <div class="vehicle-selector">
+          <button class="vehicle-btn active" data-porte="hatch" data-label="Hatch / Compacto">Hatch / Compacto</button>
+          <button class="vehicle-btn" data-porte="sedan" data-label="Sedan">Sedan</button>
+          <button class="vehicle-btn" data-porte="suv" data-label="SUV / Caminhonete">SUV / Caminhonete</button>
+        </div>
+      </div>
+
+      <div class="services-grid">
+        <!-- Pacote 1 -->
+        <div class="service-card" data-hatch="70" data-sedan="85" data-suv="100">
+          <div class="service-top">
+            <div class="service-info">
+              <h3>Lavagem Técnica Completa</h3>
+              <p>Pré-lavagem com snow foam, limpeza detalhada de rodas, caixa de rodas, aspiração interna e cera líquida.</p>
+            </div>
+            <span class="price">R$ 70</span>
+          </div>
+          <button class="btn-card" data-servico="Lavagem Técnica Completa">Agendar este pacote →</button>
+        </div>
+
+        <!-- Pacote 2 -->
+        <div class="service-card" data-hatch="180" data-sedan="210" data-suv="250">
+          <div class="service-top">
+            <div class="service-info">
+              <h3>Lavagem Detalhada + Cera</h3>
+              <p>Descontaminação de pintura, limpeza de emblemas e grades com pincel, hidratação de plásticos e selante.</p>
+            </div>
+            <span class="price">R$ 180</span>
+          </div>
+          <button class="btn-card" data-servico="Lavagem Detalhada + Cera">Agendar este pacote →</button>
+        </div>
+
+        <!-- Pacote 3 -->
+        <div class="service-card" data-hatch="320" data-sedan="370" data-suv="430">
+          <div class="service-top">
+            <div class="service-info">
+              <h3>Higienização Interna Profunda</h3>
+              <p>Limpeza e extração de sujeira em bancos (tecido ou couro), teto, carpetes, painel e oxi-sanitização.</p>
+            </div>
+            <span class="price">R$ 320</span>
+          </div>
+          <button class="btn-card" data-servico="Higienização Interna Profunda">Agendar este pacote →</button>
+        </div>
+
+        <!-- Pacote 4 -->
+        <div class="service-card" data-hatch="480" data-sedan="550" data-suv="650">
+          <div class="service-top">
+            <div class="service-info">
+              <h3>Polimento Técnico Comercial</h3>
+              <p>Remoção de micro-riscos, manchas de chuva ácida e oxidação, devolvendo o brilho espelhado ao verniz.</p>
+            </div>
+            <span class="price">R$ 480</span>
+          </div>
+          <button class="btn-card" data-servico="Polimento Técnico Comercial">Solicitar avaliação →</button>
+        </div>
+
+        <!-- Pacote 5 -->
+        <div class="service-card" data-hatch="950" data-sedan="1100" data-suv="1300">
+          <div class="service-top">
+            <div class="service-info">
+              <h3>Vitrificação de Pintura (3 Anos)</h3>
+              <p>Polimento técnico completo + aplicação de coating cerâmico de alta dureza e hidrorepelência extrema.</p>
+            </div>
+            <span class="price">R$ 950</span>
+          </div>
+          <button class="btn-card" data-servico="Vitrificação de Pintura">Solicitar avaliação →</button>
+        </div>
+
+        <!-- Pacote 6 -->
+        <div class="service-card" data-hatch="120" data-sedan="120" data-suv="140">
+          <div class="service-top">
+            <div class="service-info">
+              <h3>Limpeza Técnica de Motor</h3>
+              <p>Limpeza segura a vapor/pincel sem excesso de água, seguida de verniz protetor para mangueiras e plásticos.</p>
+            </div>
+            <span class="price">R$ 120</span>
+          </div>
+          <button class="btn-card" data-servico="Limpeza Técnica de Motor">Agendar este serviço →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Diferenciais -->
+  <section id="diferenciais" class="features section">
+    <div class="container features-grid">
+      <div class="feature-item">
+        <h3>Produtos Neutros e Seguros</h3>
+        <p>Não usamos produtos ácidos ou solupan que queimam plásticos, borrachas e o verniz do seu carro.</p>
+      </div>
+      <div class="feature-item">
+        <h3>Ambiente Coberto e Seguro</h3>
+        <p>Seu veículo fica protegido do sol e da chuva durante todo o processo de detalhamento.</p>
+      </div>
+      <div class="feature-item">
+        <h3>Atendimento com Hora Marcada</h3>
+        <p>Sem deixar o carro parado o dia inteiro sem previsão. Agende seu horário direto pelo WhatsApp.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé / Localização -->
+  <footer id="localizacao" class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h3 class="logo">APEX <span>DETAILING</span></h3>
+        <p>Estética automotiva especializada em cuidado, proteção e brilho.</p>
+      </div>
+      <div>
+        <h4>Horário de Funcionamento</h4>
+        <p>Segunda a Sexta: 08h às 18h30</p>
+        <p>Sábado: 08h às 14h</p>
+      </div>
+      <div>
+        <h4>Onde Estamos</h4>
+        <p>Rua Exemplo, 450 - Vila Nova</p>
+        <p>Jaraguá do Sul - SC</p>
+        <a href="https://google.com" target="_blank" class="map-link">Abrir no Google Maps →</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Apex Detailing. Modelo demonstrativo.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
